@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Student Registration Form</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet"
+          href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="container form-container mt-5">
+        <h2 class="text-center mb-4 title-text">Student Registration Form</h2>
+
+        <form action="#" onsubmit="return validation()">
+
+            <!-- Personal Details -->
+            <h4 class="section-title">Personal Details</h4>
+
+            <div class="form-group">
+                <label>First Name:</label>
+                <input type="text" class="form-control" id="fname">
+                <span id="fname_error" class="error"></span>
+            </div>
+
+            <div class="form-group">
+                <label>Last Name:</label>
+                <input type="text" class="form-control" id="lname">
+                <span id="lname_error" class="error"></span>
+            </div>
+
+            <div class="form-group">
+                <label>Email:</label>
+                <input type="email" class="form-control" id="email">
+                <span id="email_error" class="error"></span>
+            </div>
+
+            <div class="form-group">
+                <label>Password:</label>
+                <input type="password" class="form-control" id="password">
+                <span id="password_error" class="error"></span>
+            </div>
+
+            <div class="form-group">
+                <label>Date of Birth:</label>
+                <input type="date" class="form-control" id="dob">
+            </div>
+
+            <div class="form-group">
+                <label>Age:</label>
+                <input type="number" class="form-control" id="age">
+            </div>
+
+            <h4 class="section-title">Gender</h4>
+            <div class="form-check">
+                <input class="form-check-input" type="radio" name="gender">
+                <label class="form-check-label">Male</label>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" type="radio" name="gender">
+                <label class="form-check-label">Female</label>
+            </div>
+            <div class="form-check mb-3">
+                <input class="form-check-input" type="radio" name="gender">
+                <label class="form-check-label">Other</label>
+            </div>
+
+            <!-- Contact Information -->
+            <h4 class="section-title">Contact Information</h4>
+
+            <div class="form-group">
+                <label>Phone Number:</label>
+                <input type="tel" class="form-control" id="phone">
+            </div>
+
+            <div class="form-group">
+                <label>Address:</label>
+                <textarea rows="3" class="form-control" id="address"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Country:</label>
+                <select class="form-control" id="country">
+                    <option>India</option>
+                    <option>USA</option>
+                    <option>UK</option>
+                </select>
+            </div>
+
+            <!-- Education Details -->
+            <h4 class="section-title">Education Details</h4>
+
+            <div class="form-group">
+                <label>University:</label>
+                <input type="text" class="form-control" id="college">
+            </div>
+
+            <div class="form-group">
+                <label>Select Course:</label>
+                <select class="form-control" id="course">
+                    <option>B.Tech</option>
+                    <option>MCA</option>
+                    <option>BCA</option>
+                    <option>M.Tech</option>
+                </select>
+            </div>
+
+            <h4 class="section-title">Skills</h4>
+            <div class="form-check">
+                <input type="checkbox" class="form-check-input" name="skills">
+                <label class="form-check-label">Python</label>
+            </div>
+
+            <div class="form-check">
+                <input type="checkbox" class="form-check-input" name="skills">
+                <label class="form-check-label">Java</label>
+            </div>
+
+            <div class="form-check">
+                <input type="checkbox" class="form-check-input" name="skills">
+                <label class="form-check-label">C++</label>
+            </div>
+
+            <div class="form-check mb-3">
+                <input type="checkbox" class="form-check-input" name="skills">
+                <label class="form-check-label">Web Development</label>
+            </div>
+
+            <!-- Resume Upload -->
+            <h4 class="section-title">Upload Resume</h4>
+            <div class="form-group">
+                <input type="file" class="form-control" name="resume" accept=".pdf,.doc,.docx">
+            </div>
+
+            <!-- Buttons -->
+            <button type="submit" class="btn btn-primary btn-block">Submit</button>
+            <button type="reset" class="btn btn-secondary btn-block">Reset</button>
+
+        </form>
+    </div>
+
+    <script src="signup.js"></script>
+</body>
+</html>
